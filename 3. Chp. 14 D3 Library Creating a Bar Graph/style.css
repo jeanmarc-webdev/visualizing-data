@@ -1,0 +1,15 @@
+.lower {
+  fill: purple;
+}
+
+.upper {
+  fill: orangered;
+}
+
+.number {
+  fill: yellow;
+}
+
+.other {
+  fill: #555;
+}
